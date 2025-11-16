@@ -1,0 +1,10 @@
+img {
+    width: 300px;
+    margin: 10px 0;
+}
+
+#btn {
+    padding: 7px 10px;
+    background-color: rgb(198, 198, 255);
+    border: none;
+}
